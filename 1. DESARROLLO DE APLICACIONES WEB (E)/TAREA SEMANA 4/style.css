@@ -1,0 +1,132 @@
+/* Estilos CSS3 personalizados - Sistema de Gestión de Inventario */
+
+:root {
+  --color-primario: #0d6efd;
+  --color-primario-oscuro: #0a4db3;
+  --color-secundario: #1e293b;
+  --color-fondo: #f8fafc;
+  --color-texto: #334155;
+  --color-borde: #dbe4f0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+  line-height: 1.6;
+}
+
+/* Barra de navegación */
+.navbar-nav .nav-link {
+  transition: color 0.25s ease, transform 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  transform: translateY(-1px);
+}
+
+/* Encabezados de sección */
+.section-title {
+  color: var(--color-secundario);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* Tarjetas personalizadas con bordes y efecto hover sin sombras */
+.custom-card {
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primario);
+}
+
+/* Imagen responsiva destacada */
+.about-img {
+  border: 3px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.02);
+}
+
+/* Formulario de contacto */
+.contact-box {
+  background-color: #ffffff;
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+}
+
+.form-control {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: var(--color-primario);
+  box-shadow: none;
+}
+
+/* Botones con transición */
+.btn {
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Sección de información adicional */
+.info-aside {
+  background-color: #eef4ff;
+  border-radius: 10px;
+}
+
+/* Pie de página */
+.site-footer {
+  background-color: var(--color-secundario);
+  color: #e2e8f0;
+}
+
+/* Media queries para tablet y pantallas pequeñas */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    padding-top: 0.5rem;
+    gap: 0.25rem;
+  }
+
+  .about-img {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 576px) {
+  #inicio h1 {
+    font-size: 1.85rem;
+  }
+
+  #inicio .lead {
+    font-size: 1rem;
+  }
+
+  #inicio .btn {
+    width: 100%;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .contact-box .m-3,
+  .info-aside .m-3 {
+    margin: 0.5rem !important;
+  }
+}
